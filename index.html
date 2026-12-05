@@ -94,6 +94,7 @@
 
   /* Projet */
   .project { display: grid; grid-template-columns: 1fr 1.25fr; gap: 40px; align-items: start; }
+  .project + .project { margin-top: 72px; padding-top: 72px; border-top: 1px solid var(--line); }
   .project h3 { font-size: 1.5rem; margin-bottom: 12px; }
   .project p { color: var(--muted); margin-bottom: 16px; }
   .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
@@ -243,7 +244,7 @@
   <div class="wrap">
     <div class="section-head">
       <h2>Projets</h2>
-      <p>Une réalisation concrète, testée sur un vrai serveur Discord. Cliquez sur une image pour l'agrandir.</p>
+      <p>Des réalisations concrètes et testées. Cliquez sur une image pour l'agrandir.</p>
     </div>
     <div class="project">
       <div>
@@ -270,6 +271,32 @@
         <figure><img src="img/12_logs.png" alt="Logs de messages modifiés et supprimés" loading="lazy"></figure>
         <figure><img src="img/04_rang_classement_pileouface.png" alt="Rang, classement et mini-jeu" loading="lazy"></figure>
         <figure class="wide"><img src="img/06_ticket_ouvert.png" alt="Ticket de support privé" loading="lazy"></figure>
+      </div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h3>Site vitrine : restaurant « Maison Olivette »</h3>
+        <div class="tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Responsive</span>
+        </div>
+        <p>Site de démonstration pour un restaurant fictif : une page élégante, rapide et adaptée au mobile, avec tout ce qu'un commerce attend de son site.</p>
+        <ul class="features">
+          <li>📱 Adapté mobile, tablette et ordinateur</li>
+          <li>🍽️ Carte à onglets (entrées, plats, desserts)</li>
+          <li>📅 Formulaire de réservation avec vérifications</li>
+          <li>🖼️ Galerie photo plein écran</li>
+          <li>🗺️ Plan d'accès et horaires</li>
+          <li>⚡ Sans framework, chargement rapide</li>
+        </ul>
+        <p style="margin-top:20px"><a class="btn btn-primary" href="https://blerito.github.io/maison-olivette/" target="_blank" rel="noopener">Voir le site en ligne</a></p>
+      </div>
+      <div class="gallery">
+        <figure class="wide"><img src="img/olivette_hero.jpg" alt="Page d'accueil du site Maison Olivette" loading="lazy"></figure>
+        <figure><img src="img/olivette_carte.jpg" alt="Carte du restaurant à onglets" loading="lazy"></figure>
+        <figure><img src="img/olivette_apropos.jpg" alt="Section présentation du bistrot" loading="lazy"></figure>
+        <figure><img src="img/olivette_galerie.jpg" alt="Galerie photo" loading="lazy"></figure>
+        <figure><img src="img/olivette_reserver.jpg" alt="Avis et formulaire de réservation" loading="lazy"></figure>
       </div>
     </div>
   </div>
