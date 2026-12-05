@@ -368,6 +368,31 @@
         <figure><img src="img/esp32_wokwi.jpg" alt="Code et simulation dans Wokwi" loading="lazy"></figure>
       </div>
     </div>
+
+    <div class="project">
+      <div>
+        <h3>Débruitage d'un ECG et mesure du rythme cardiaque</h3>
+        <div class="tags">
+          <span class="tag">MATLAB</span><span class="tag">GNU Octave</span><span class="tag">Traitement du signal</span><span class="tag">Filtrage numérique</span><span class="tag">FFT</span>
+        </div>
+        <p>Un électrocardiogramme perturbé comme un vrai enregistrement (dérive de la ligne de base, parasite du secteur à 50 Hz, bruit) est nettoyé par une chaîne de filtres numériques. Le script détecte ensuite chaque battement et calcule la fréquence cardiaque. Tout est codé à la main, sans toolbox : le code tourne dans MATLAB comme dans Octave.</p>
+        <ul class="features">
+          <li>📈 Analyse spectrale par FFT</li>
+          <li>🎛️ Filtres Butterworth et coupe-bande 50 Hz</li>
+          <li>↔️ Filtrage sans déphasage (aller-retour)</li>
+          <li>❤️ Détection des battements : 12 sur 12</li>
+          <li>🔇 Parasite 50 Hz atténué de 90 dB</li>
+          <li>🧾 Code commenté et figures automatiques</li>
+        </ul>
+        <p style="margin-top:20px"><a class="btn btn-primary" href="https://github.com/Blerito/ecg-traitement-signal" target="_blank" rel="noopener">Voir le code source</a></p>
+      </div>
+      <div class="gallery">
+        <figure class="wide"><img src="img/ecg_signal.jpg" alt="ECG avant et après filtrage avec les battements détectés" loading="lazy"></figure>
+        <figure><img src="img/ecg_spectre.jpg" alt="Spectre du signal avant et après filtrage" loading="lazy"></figure>
+        <figure><img src="img/ecg_filtres.jpg" alt="Réponse en fréquence de la chaîne de filtres" loading="lazy"></figure>
+        <figure class="wide"><img src="img/ecg_fc.jpg" alt="Fréquence cardiaque battement par battement" loading="lazy"></figure>
+      </div>
+    </div>
   </div>
 </section>
 
